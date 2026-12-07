@@ -22,7 +22,7 @@ The work was built across Units 2 to 7:
 ## Repository Contents
 
 ```text
-RMC_ER_Text_Analytics.ipynb   Full Colab notebook with code, outputs, and notes (Units 2 to 7)
+Research_Medical_Center_ER_Patient_Experience_Analysis.ipynb   Full Colab notebook with code, outputs, and notes (Units 2 to 7)
 README.md                     This report
 images/                       Charts exported from the notebook
 ```
