@@ -411,3 +411,7 @@ Research Medical Center. (n.d.-c). *Research Medical Center*. HCA Midwest Health
 Sehgal, N. K., Guntuku, S. C., Southwick, L., Merchant, R. M., & Agarwal, A. K. (2025). Online reviews of health care facilities. *JAMA Network Open, 8*(8), Article e2524505. https://doi.org/10.1001/jamanetworkopen.2025.24505
 
 Shakil, H., Farooq, A., & Kalita, J. (2024). Abstractive text summarization: State of the art, challenges, and improvements. *Neurocomputing, 603*, Article 128255. https://doi.org/10.1016/j.neucom.2024.128255
+
+## Author
+Student Name: Regina Amy Huno
+Course: CIS617_Text Analytics
