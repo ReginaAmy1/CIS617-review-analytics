@@ -416,3 +416,6 @@ Shakil, H., Farooq, A., & Kalita, J. (2024). Abstractive text summarization: Sta
 Student Name: Regina Amy Huno
 
 Course: CIS617_Text Analytics
+
+Course Professor: : Dr. Sahand Hajifar
+
