@@ -417,5 +417,5 @@ Student Name: Regina Amy Huno
 
 Course: CIS617_Text Analytics
 
-Course Professor: : Dr. Sahand Hajifar
+Course Professor: Dr. Sahand Hajifar
 
