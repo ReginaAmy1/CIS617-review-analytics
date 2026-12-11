@@ -42,7 +42,7 @@ The Place ID in the notebook belongs to the business listing, not to a person.
 
 ## How to Run the Notebook
 
-1. Open `RMC_ER_Text_Analytics.ipynb` in Google Colab.
+1. Open `Research_Medical_Center_ER_Patient_Experience_Analysis.ipynb` in Google Colab.
 2. Set the runtime to GPU (Runtime > Change runtime type > T4 GPU). Units 6 and 7 load transformer models.
 3. Add an Apify API token in Colab Secrets with the name `APIFY_TOKEN`.
 4. Change `path` in the setup cell to a folder in your own Google Drive.
